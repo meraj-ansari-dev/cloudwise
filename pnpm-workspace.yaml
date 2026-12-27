@@ -1,8 +1,9 @@
-packages:
-  - "."
-
-allowBuilds:
-  "@prisma/client": true
-  "@prisma/engines": true
-  core-js: false
-  prisma: true
+permissions:
+  '@prisma/client':
+    build: true
+  '@prisma/engines':
+    build: true
+  prisma:
+    build: true
+  core-js:
+    build: false
